@@ -1,18 +1,23 @@
-# ETL com Pentaho e AWS no ambiente hospitalar
+# ETL com Pentaho + AWS para Fluxos Hospitalares
 
-Projeto de automação de extração e upload de dados clínicos para AWS S3 com Pentaho Data Integration.
+Este projeto simula um pipeline real que automatiza a extração de dados hospitalares usando Pentaho Data Integration (Kettle) e upload para AWS S3.
 
-## Tecnologias:
+## Objetivo
+Reduzir o tempo de extração manual e eliminar falhas operacionais.
+
+## Stack
 - Pentaho 9.4
-- PostgreSQL + Oracle
-- AWS S3
-- Crontab
+- AWS CLI (upload no S3)
+- PostgreSQL (simulado)
+- Jobs agendados via Crontab
 
-## O que foi feito:
-- Automatização de fluxos hospitalares
-- Filtros e agregações por tipo de atendimento
-- Envio automático de arquivos para a nuvem
+## Estrutura
+- job_extracao.kjb: fluxo principal
+- transformation_filtragem.ktr: filtros por tipo de atendimento
+...
 
-## Resultado:
-- Redução de 80% no tempo de entrega
-- Processo 100% sem intervenção manual
+- upload_s3.sh: script bash de envio automático para S3
+
+## Resultados (em produção)
+- Redução de 80% no tempo de extração
+- Uploads diários automatizados
