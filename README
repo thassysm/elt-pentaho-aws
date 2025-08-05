@@ -1,0 +1,18 @@
+# ETL com Pentaho e AWS no ambiente hospitalar
+
+Projeto de automação de extração e upload de dados clínicos para AWS S3 com Pentaho Data Integration.
+
+## Tecnologias:
+- Pentaho 9.4
+- PostgreSQL + Oracle
+- AWS S3
+- Crontab
+
+## O que foi feito:
+- Automatização de fluxos hospitalares
+- Filtros e agregações por tipo de atendimento
+- Envio automático de arquivos para a nuvem
+
+## Resultado:
+- Redução de 80% no tempo de entrega
+- Processo 100% sem intervenção manual
